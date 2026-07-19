@@ -1,0 +1,10 @@
+bin/
+obj/
+
+*.exe
+*.o
+
+*.layout
+*.depend
+
+.vscode/
