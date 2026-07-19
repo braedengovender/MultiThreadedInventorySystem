@@ -9,7 +9,7 @@ This project was developed as part of the **COMP315: Advanced Programming** modu
 
 The application is a console-based inventory and order processing system that simulates a real world warehouse where multiple customer orders are processed concurrently. The project demonstrates modern C++ programming concepts including object oriented programming, thread synchronization, smart pointers, STL containers and file persistence.
 
-The project was developed by **Code Crusaders**, a seven-member development team, using C++ and the producer-consumer threading model.
+The project was developed by **Code Crusaders**, a seven member development team, using C++ and the producer-consumer threading model.
 
 ---
 
@@ -70,7 +70,7 @@ The project was developed by **Code Crusaders**, a seven-member development team
 
 ## Project Status
 
-This project was completed in Semester 1 2026 as part of the University of KwaZulu-Natal's COMP315 Advanced Programming module. It achieved a final project mark of **90.80%**. The repository is being shared as part of my software development portfolio.
+This project was completed in Semester 1 2026 as part of the University of KwaZulu-Natal's COMP315 Advanced Programming module. It achieved a final project mark of **90.80%**. The repository is being shared as part of our software development portfolio's.
 
 ---
 
